@@ -11,3 +11,15 @@ The array is searched sequentially and unsorted items are moved and inserted int
 Merge sort is a sorting technique based on divide and conquer technique. With worst-case time complexity being Ο(n log n), it is one of the most respected algorithms.
 
 Merge sort first divides the array into equal halves and then combines them in a sorted manner.
+##Stack
+
+A stack is an Abstract Data Type (ADT), commonly used in most programming languages.
+
+A real-world stack allows operations at one end only. For example, we can place or remove a card or plate from the top of the stack only. Likewise, Stack ADT allows all data operations at one end only. At any given time, we can only access the top element of a stack.
+
+This feature makes it LIFO data structure. LIFO stands for Last-in-first-out. Here, the element which is placed (inserted or added) last, is accessed first. In stack terminology, insertion operation is called PUSH operation and removal operation is called POP operation.
+push() − Pushing (storing) an element on the stack.
+pop() − Removing (accessing) an element from the stack.
+length()-return the length of the list
+printAll()- print all elements on list
+
