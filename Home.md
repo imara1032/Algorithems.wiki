@@ -27,3 +27,10 @@ This feature makes it LIFO data structure. LIFO stands for Last-in-first-out. He
 
 *printAll()- print all elements on list.*
 
+##Heap Sort Algorithm
+
+heapsort. Like merge sort,
+but unlike insertion sort, heapsort’s running time is n (log n). Like insertion sort,
+but unlike merge sort, heapsort sorts in place: only a constant number of array
+elements are stored outside the input array at any time. Thus, heapsort combines
+the better attributes of the two sorting algorithms we have already discussed.
